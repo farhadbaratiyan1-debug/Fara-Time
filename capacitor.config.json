@@ -1,0 +1,23 @@
+{
+  "appId": "com.faratime.app",
+  "appName": "فرا تایم",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#060b18"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0,
+      "backgroundColor": "#060b18",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "backgroundColor": "#060b18",
+      "style": "DARK"
+    }
+  }
+}
